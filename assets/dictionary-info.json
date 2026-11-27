@@ -1,0 +1,8 @@
+{
+  "source": "https://raw.githubusercontent.com/Harrix/Russian-Nouns/6f0ae9f0619cf0401c6935b7cbba1165bf4c7f19/dist/russian_nouns.txt",
+  "revision": "6f0ae9f0619cf0401c6935b7cbba1165bf4c7f19",
+  "license": "MIT",
+  "count": 50859,
+  "baseCount": 52,
+  "changes": "Lowercase nouns, 2–24 Cyrillic letters, ё→е; no hyphens; 9 modern nouns added; 5 obscenities excluded."
+}
